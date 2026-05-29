@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Claude Code (upstream CLI) issues
+    url: https://github.com/anthropics/claude-code/issues
+    about: For issues with the underlying `claude` CLI, please report them to Anthropic.
+  - name: Security disclosure
+    url: https://github.com/amanboora/claudia/security/advisories/new
+    about: Privately report a security vulnerability.

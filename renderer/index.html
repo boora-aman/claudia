@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self';" />
+  <title>Claudia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="vendor/hljs-theme.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-mark">C</div>
+          <div class="brand-text">Claudia</div>
+        </div>
+        <button class="icon-btn" id="newChatBtn" title="New chat (Ctrl+N)">＋</button>
+      </div>
+      <div class="sessions" id="sessionsList"></div>
+      <div class="sidebar-footer">
+        <div class="cwd-row">
+          <span class="cwd-label">Working dir</span>
+          <button class="link-btn" id="pickDirBtn" title="Choose folder">change</button>
+        </div>
+        <div class="cwd-path" id="cwdPath">~</div>
+        <div class="status" id="status">Checking claude CLI…</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="chat-title" id="chatTitle">New chat</div>
+        <div class="topbar-actions">
+          <span class="model-pill" id="modelPill">claude</span>
+        </div>
+      </header>
+
+      <section class="messages" id="messages">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-logo">◆</div>
+          <h2>Welcome to Claudia</h2>
+          <p>A desktop client for the <code>claude</code> CLI on your machine. Anything you can ask in the terminal works here.</p>
+          <div class="suggestions">
+            <button class="chip" data-suggest="Summarize what's in this directory">Summarize this directory</button>
+            <button class="chip" data-suggest="What can you do?">What can you do?</button>
+            <button class="chip" data-suggest="Write a small Python script that prints today's date">Write a Python snippet</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="composer">
+        <div class="composer-inner">
+          <textarea id="input" rows="1" placeholder="Message Claude…  (Enter to send, Shift+Enter for newline)"></textarea>
+          <div class="composer-actions">
+            <button id="cancelBtn" class="cancel-btn" hidden>Stop</button>
+            <button id="sendBtn" class="send-btn" disabled>Send</button>
+          </div>
+        </div>
+        <div class="composer-hint" id="composerHint"></div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="vendor/vendor.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

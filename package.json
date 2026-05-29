@@ -1,0 +1,96 @@
+{
+  "name": "claudia",
+  "version": "0.1.0",
+  "description": "Claudia — an open-source Linux desktop client for Claude Code.",
+  "main": "main.js",
+  "author": {
+    "name": "Aman Boora",
+    "email": "aman.boora@alfastack.in"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/amanboora/claudia",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amanboora/claudia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amanboora/claudia/issues"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "electron",
+    "desktop",
+    "linux",
+    "ai",
+    "llm"
+  ],
+  "scripts": {
+    "build:vendor": "esbuild build/vendor-entry.js --bundle --format=iife --outfile=renderer/vendor/vendor.js --minify",
+    "postinstall": "npm run build:vendor",
+    "start": "electron . --no-sandbox",
+    "dist": "npm run build:vendor && electron-builder --linux deb AppImage",
+    "dist:deb": "npm run build:vendor && electron-builder --linux deb",
+    "dist:appimage": "npm run build:vendor && electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.28.0"
+  },
+  "dependencies": {
+    "highlight.js": "^11.10.0",
+    "marked": "^15.0.4"
+  },
+  "build": {
+    "appId": "in.alfastack.claudia",
+    "productName": "Claudia",
+    "artifactName": "${productName}-${version}-${arch}.${ext}",
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "assets/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "deb",
+        "AppImage"
+      ],
+      "category": "Development",
+      "icon": "assets/icon.png",
+      "synopsis": "Desktop client for Claude Code on Linux",
+      "description": "Claudia is an unofficial, open-source desktop client for the Claude Code CLI on Linux.",
+      "maintainer": "Aman Boora <aman.boora@alfastack.in>",
+      "vendor": "Aman Boora",
+      "desktop": {
+        "entry": {
+          "Name": "Claudia",
+          "Comment": "Desktop client for Claude Code",
+          "Categories": "Development;IDE;Utility;",
+          "Keywords": "claude;ai;llm;code;assistant;"
+        }
+      }
+    },
+    "deb": {
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libdrm2",
+        "libgbm1",
+        "libxcb-dri3-0"
+      ]
+    },
+    "appImage": {
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    }
+  }
+}
