@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/anthropics/claude-code/issues
     about: For issues with the underlying `claude` CLI, please report them to Anthropic.
   - name: Security disclosure
-    url: https://github.com/amanboora/claudia/security/advisories/new
+    url: https://github.com/boora-aman/claudia/security/advisories/new
     about: Privately report a security vulnerability.

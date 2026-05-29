@@ -20,5 +20,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `.deb` and `AppImage` distributions for Linux x86_64.
 - MIT license.
 
-[Unreleased]: https://github.com/amanboora/claudia/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/amanboora/claudia/releases/tag/v0.1.0
+[Unreleased]: https://github.com/boora-aman/claudia/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/boora-aman/claudia/releases/tag/v0.1.0

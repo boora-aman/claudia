@@ -8,7 +8,7 @@ By participating in this project you agree to abide by the [Code of Conduct](COD
 
 ## Ways to contribute
 
-- **Report bugs** via the [issue tracker](https://github.com/amanboora/claudia/issues). Please include your distro, Claudia version, `claude --version`, and steps to reproduce.
+- **Report bugs** via the [issue tracker](https://github.com/boora-aman/claudia/issues). Please include your distro, Claudia version, `claude --version`, and steps to reproduce.
 - **Suggest features** via the issue tracker. Describe the use case first, then the proposed solution.
 - **Send patches** via pull requests (see below).
 - **Improve documentation** — typos and clarifications are always welcome.
@@ -16,7 +16,7 @@ By participating in this project you agree to abide by the [Code of Conduct](COD
 ## Development setup
 
 ```bash
-git clone https://github.com/amanboora/claudia.git
+git clone https://github.com/boora-aman/claudia.git
 cd claudia
 npm install            # installs deps and bundles vendor JS
 npm start              # launch from source

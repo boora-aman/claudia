@@ -75,7 +75,7 @@ Claudia is an open-source desktop wrapper around the official `claude` CLI, givi
 
 ### Option A — Download a release
 
-Grab the latest `.deb` or `AppImage` from the [Releases page](https://github.com/amanboora/claudia/releases).
+Grab the latest `.deb` or `AppImage` from the [Releases page](https://github.com/boora-aman/claudia/releases).
 
 **Debian / Ubuntu (.deb):**
 
@@ -157,7 +157,7 @@ CLAUDE_BIN=/custom/path/to/claude claudia
 ### Steps
 
 ```bash
-git clone https://github.com/amanboora/claudia.git
+git clone https://github.com/boora-aman/claudia.git
 cd claudia
 npm install               # also bundles vendor JS via postinstall
 npm start                 # run the app from source
@@ -207,7 +207,7 @@ Artifacts are written to `dist/`.
 - [ ] arm64 builds
 - [ ] Telemetry-free crash reporter (opt-in)
 
-See [open issues](https://github.com/amanboora/claudia/issues) for the live list.
+See [open issues](https://github.com/boora-aman/claudia/issues) for the live list.
 
 ---
 
@@ -215,7 +215,7 @@ See [open issues](https://github.com/amanboora/claudia/issues) for the live list
 
 Contributions are very welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
-For bug reports and feature requests, use the [issue templates](https://github.com/amanboora/claudia/issues/new/choose).
+For bug reports and feature requests, use the [issue templates](https://github.com/boora-aman/claudia/issues/new/choose).
 
 ---
 

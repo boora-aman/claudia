@@ -8,13 +8,13 @@
     "email": "aman.boora@alfastack.in"
   },
   "license": "MIT",
-  "homepage": "https://github.com/amanboora/claudia",
+  "homepage": "https://github.com/boora-aman/claudia",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amanboora/claudia.git"
+    "url": "git+https://github.com/boora-aman/claudia.git"
   },
   "bugs": {
-    "url": "https://github.com/amanboora/claudia/issues"
+    "url": "https://github.com/boora-aman/claudia/issues"
   },
   "keywords": [
     "claude",
